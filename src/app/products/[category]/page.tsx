@@ -3,11 +3,32 @@ import { ProductCard } from "@/components/cards";
 import { CTASection } from "@/components/CTASection";
 import { AntiSlipVariant, FilmHero, GradeComparison, WhyBranded } from "@/components/film";
 import { Applications, Documents, Overview, ProductHero, QualityBlock, Related, rfqFor, Specs, SubNav } from "@/components/product";
+import { InfographicSection } from "@/components/Infographic";
 import { JsonLd, SectionHeading } from "@/components/ui";
 import { imgSrc } from "@/components/Img";
 import { categories, getCategory } from "@/content/products";
 import { docsForProduct } from "@/content/documents";
 import { pageMeta, productLd } from "@/lib/seo";
+
+/** Designer-supplied artwork shown on the ranges it describes. */
+const categoryInfographic: Record<string, { eyebrow: string; title: string; lede: string; name: string; alt: string; caption: string }> = {
+  "film-faced-plywood": {
+    eyebrow: "At a glance",
+    title: "What the premium film face gives you",
+    lede: "A high-density phenolic film on a calibrated hardwood core: it sheds water, releases cleanly and survives repeated pours.",
+    name: "infographic-premium-film-faced",
+    alt: "KOSMEX premium film faced plywood: waterproof surface, high film density, many times reuse",
+    caption: "KOSMEX premium film faced plywood — waterproof face, high film density, repeated re-use.",
+  },
+  "upholstery-plywood": {
+    eyebrow: "Comparison",
+    title: "Upholstery plywood is not commercial plywood",
+    lede: "Sofa frames and bed slats load the panel in bending for years. The core, the glue and the press pressure differ from a packing-grade board.",
+    name: "infographic-upholstery-vs-commercial",
+    alt: "Comparison of KOSMEX upholstery plywood and normal commercial plywood across bending strength, load bearing, glue bond, hot press pressure, screw holding and typical applications",
+    caption: "KOSMEX upholstery plywood compared with normal commercial plywood.",
+  },
+};
 
 export const dynamicParams = false;
 export const generateStaticParams = () => categories.map((c) => ({ category: c.slug }));
@@ -65,6 +86,13 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
 
       <Overview paragraphs={c.overview} strengths={c.benefits} considerations={c.flagship ? ["Re-use depends on handling, release agent and pour type", "Specify grade per application", "Reseal cut edges on site"] : ["Grade, glue and emission class are agreed per order", "Range TDS pending publication"]} />
       {c.flagship ? <GradeComparison rows={c.specs} /> : <Specs rows={c.specs} name={c.name} />}
+      {categoryInfographic[c.slug] && (
+        <InfographicSection
+          tone="white"
+          {...categoryInfographic[c.slug]}
+          maxWidth={c.slug === "upholstery-plywood" ? "46rem" : "40rem"}
+        />
+      )}
       <Documents docs={docs} />
       {c.flagship && <AntiSlipVariant />}
       <QualityBlock />

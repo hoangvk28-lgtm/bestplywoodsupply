@@ -1,5 +1,6 @@
 import { CTASection } from "@/components/CTASection";
 import { Img, ImageSlot } from "@/components/Img";
+import { InfographicSection } from "@/components/Infographic";
 import { ArrowLink, PageHero, SectionHeading } from "@/components/ui";
 import { machines, qcStages } from "@/content/quality";
 import { site } from "@/content/site";
@@ -69,6 +70,17 @@ export default function ManufacturingPage() {
           </ol>
         </div>
       </section>
+
+      <InfographicSection
+        tone="white"
+        eyebrow="Process map"
+        title="Premium film faced plywood, step by step"
+        lede="The seventeen operations our premium film faced line runs, from veneer selection through to container loading."
+        name="infographic-film-faced-production-process"
+        alt="KOSMEX premium film faced plywood production process: 17 steps grouped into material preparation, core assembly, surface finishing, and quality and shipping"
+        caption="KOSMEX premium film faced plywood production process — 17 steps in four stages."
+        maxWidth="60rem"
+      />
 
       <section className="section on-dark bg-forest text-white">
         <div className="wrap">

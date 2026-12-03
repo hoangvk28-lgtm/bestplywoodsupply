@@ -29,6 +29,12 @@ for f in sorted((SRC / "photos").glob("*.jpg")):
         name = f"{f.stem}-{tw}.webp"
         im.resize((tw, th), Image.LANCZOS).save(OUT / name, "WEBP", quality=88, method=6)
         variants.append(tw)
+    # Always offer the native width too, so text-heavy artwork (infographics)
+    # is not capped at the last standard step below it.
+    if w not in variants:
+        im.resize((w, h), Image.LANCZOS).save(OUT / f"{f.stem}-{w}.webp", "WEBP", quality=88, method=6)
+        variants.append(w)
+        variants.sort()
     manifest[f.stem] = {"width": w, "height": h, "variants": variants}
 
 # Film print artwork: the genuine 1250 x 2500 mm KOSMEX pattern.

@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { DocumentCard } from "@/components/cards";
 import { CTASection } from "@/components/CTASection";
 import { Img } from "@/components/Img";
+import { Infographic } from "@/components/Infographic";
 import { QualityNav } from "@/components/quality";
 import { TechnicalTable } from "@/components/TechnicalTable";
 import { ArrowLink, Button, PageHero, SectionHeading } from "@/components/ui";
@@ -293,6 +294,31 @@ function MaterialExpertise() {
           </ol>
         </div>
       </section>
+      <section className="section bg-white">
+        <div className="wrap">
+          <SectionHeading
+            align="split"
+            eyebrow="Core preparation"
+            title="Two steps that decide core quality"
+            lede="Veneer moisture before glue spreading, and core flatness before hot pressing, are the two controls that most affect bond strength and thickness tolerance."
+          />
+          <div className="mt-12 grid gap-8 lg:grid-cols-2">
+            <Infographic
+              name="infographic-machine-dried-veneer"
+              alt="Machine-dried core veneer: well controlled moisture content, increased glue bond strength, reduced risk of delamination"
+              caption="Machine-dried core veneer — controlled moisture before glue spreading."
+              maxWidth="100%"
+            />
+            <Infographic
+              name="infographic-sanding-core-3-times"
+              alt="Three times sanding core: smooth core before hot press and calibrated thickness across the panel"
+              caption="Core sanded three times — a smooth, calibrated core before hot pressing."
+              maxWidth="100%"
+            />
+          </div>
+        </div>
+      </section>
+
       <div className="wrap pb-16"><Link href="/resources/articles/plywood-species-compared/" className="link-arrow">Read: species compared →</Link></div>
     </>
   );

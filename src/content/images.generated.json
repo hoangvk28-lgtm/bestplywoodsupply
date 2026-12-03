@@ -3,14 +3,16 @@
     "width": 1060,
     "height": 550,
     "variants": [
-      640
+      640,
+      1060
     ]
   },
   "antislip-hexagon-closeup": {
     "width": 960,
     "height": 1166,
     "variants": [
-      640
+      640,
+      960
     ]
   },
   "antislip-panel": {
@@ -27,14 +29,16 @@
     "width": 1178,
     "height": 1159,
     "variants": [
-      640
+      640,
+      1178
     ]
   },
   "bed-slats-moisture": {
     "width": 963,
     "height": 1280,
     "variants": [
-      640
+      640,
+      963
     ]
   },
   "birch-panel-stack": {
@@ -44,7 +48,8 @@
       640,
       1200,
       1920,
-      2560
+      2560,
+      2568
     ]
   },
   "cardboard-recycling": {
@@ -52,7 +57,8 @@
     "height": 1280,
     "variants": [
       640,
-      1200
+      1200,
+      1253
     ]
   },
   "carpentry-workshop": {
@@ -60,7 +66,8 @@
     "height": 848,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "checklist-form": {
@@ -68,7 +75,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "cold-press-loading": {
@@ -86,7 +94,8 @@
     "height": 788,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "concrete-pump-site": {
@@ -94,7 +103,8 @@
     "height": 886,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "concrete-slab-pour": {
@@ -102,7 +112,8 @@
     "height": 854,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "container-loading": {
@@ -110,7 +121,8 @@
     "height": 1024,
     "variants": [
       640,
-      1200
+      1200,
+      1536
     ]
   },
   "container-ship-sea": {
@@ -118,7 +130,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "container-stack": {
@@ -126,7 +139,8 @@
     "height": 788,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "container-terminal-cranes": {
@@ -134,7 +148,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "container-truck-port": {
@@ -142,7 +157,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "contract-calculator": {
@@ -150,7 +166,8 @@
     "height": 851,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "core-layers-edge": {
@@ -187,7 +204,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "eucalyptus-core-stack": {
@@ -225,7 +243,8 @@
     "height": 2560,
     "variants": [
       640,
-      1200
+      1200,
+      1707
     ]
   },
   "eucalyptus-face-panel": {
@@ -242,14 +261,16 @@
     "height": 960,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "ev-plywood-edge": {
     "width": 1178,
     "height": 2560,
     "variants": [
-      640
+      640,
+      1178
     ]
   },
   "ev-plywood-sheets": {
@@ -257,7 +278,8 @@
     "height": 749,
     "variants": [
       640,
-      1200
+      1200,
+      1473
     ]
   },
   "ev-plywood-stack": {
@@ -275,14 +297,16 @@
     "height": 1024,
     "variants": [
       640,
-      1200
+      1200,
+      1536
     ]
   },
   "factory-layup-hall": {
     "width": 960,
     "height": 542,
     "variants": [
-      640
+      640,
+      960
     ]
   },
   "factory-press-hall": {
@@ -291,7 +315,8 @@
     "variants": [
       640,
       1200,
-      1920
+      1920,
+      2163
     ]
   },
   "ffp-black-stack-press": {
@@ -309,7 +334,8 @@
     "height": 1211,
     "variants": [
       640,
-      1200
+      1200,
+      1838
     ]
   },
   "ffp-branded-panels": {
@@ -317,14 +343,16 @@
     "height": 720,
     "variants": [
       640,
-      1200
+      1200,
+      1600
     ]
   },
   "ffp-factory-collage": {
     "width": 1086,
     "height": 1448,
     "variants": [
-      640
+      640,
+      1086
     ]
   },
   "ffp-factory-panels": {
@@ -333,7 +361,8 @@
     "variants": [
       640,
       1200,
-      1920
+      1920,
+      2400
     ]
   },
   "ffp-factory-stacks": {
@@ -342,7 +371,8 @@
     "variants": [
       640,
       1200,
-      1920
+      1920,
+      2163
     ]
   },
   "ffp-kosmex-black-face": {
@@ -377,7 +407,8 @@
     "width": 973,
     "height": 2163,
     "variants": [
-      640
+      640,
+      973
     ]
   },
   "ffp-press-output": {
@@ -405,14 +436,16 @@
     "height": 959,
     "variants": [
       640,
-      1200
+      1200,
+      1639
     ]
   },
   "ffp-render-light": {
     "width": 960,
     "height": 847,
     "variants": [
-      640
+      640,
+      960
     ]
   },
   "ffp-render-stack": {
@@ -420,7 +453,8 @@
     "height": 959,
     "variants": [
       640,
-      1200
+      1200,
+      1639
     ]
   },
   "ffp-render-standing": {
@@ -428,7 +462,8 @@
     "height": 960,
     "variants": [
       640,
-      1200
+      1200,
+      1639
     ]
   },
   "ffp-stack-angle": {
@@ -463,7 +498,8 @@
     "height": 719,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "formwork-panel-workers": {
@@ -471,7 +507,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "formwork-site-aerial": {
@@ -479,7 +516,8 @@
     "height": 854,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "formwork-slab-props": {
@@ -487,7 +525,8 @@
     "height": 960,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "formwork-wall-panels": {
@@ -495,7 +534,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "furniture-panels": {
@@ -504,7 +544,8 @@
     "variants": [
       640,
       1200,
-      1920
+      1920,
+      2048
     ]
   },
   "furniture-plywood-flat-stack": {
@@ -553,7 +594,8 @@
     "variants": [
       640,
       1200,
-      1920
+      1920,
+      2098
     ]
   },
   "hot-press-unloading": {
@@ -566,12 +608,57 @@
       2560
     ]
   },
+  "infographic-film-faced-production-process": {
+    "width": 2560,
+    "height": 2560,
+    "variants": [
+      640,
+      1200,
+      1920,
+      2560
+    ]
+  },
+  "infographic-machine-dried-veneer": {
+    "width": 1080,
+    "height": 1080,
+    "variants": [
+      640,
+      1080
+    ]
+  },
+  "infographic-premium-film-faced": {
+    "width": 1080,
+    "height": 1080,
+    "variants": [
+      640,
+      1080
+    ]
+  },
+  "infographic-sanding-core-3-times": {
+    "width": 1080,
+    "height": 1080,
+    "variants": [
+      640,
+      1080
+    ]
+  },
+  "infographic-upholstery-vs-commercial": {
+    "width": 2560,
+    "height": 3200,
+    "variants": [
+      640,
+      1200,
+      1920,
+      2560
+    ]
+  },
   "interior-furniture": {
     "width": 1280,
     "height": 720,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "kitchen-interior": {
@@ -579,7 +666,8 @@
     "height": 848,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "log-stack": {
@@ -587,7 +675,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "okoume-face-panel": {
@@ -595,7 +684,8 @@
     "height": 960,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "packing-carton-sheets": {
@@ -624,7 +714,8 @@
     "variants": [
       640,
       1200,
-      1920
+      1920,
+      2400
     ]
   },
   "packing-plywood-bundle": {
@@ -671,7 +762,8 @@
     "height": 1024,
     "variants": [
       640,
-      1200
+      1200,
+      1536
     ]
   },
   "panel-sanding-machine": {
@@ -689,7 +781,8 @@
     "height": 2560,
     "variants": [
       640,
-      1200
+      1200,
+      1735
     ]
   },
   "pine-plywood-face": {
@@ -707,7 +800,8 @@
     "height": 887,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "plywood-layers-macro": {
@@ -715,7 +809,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "plywood-warehouse-racks": {
@@ -723,7 +818,8 @@
     "height": 851,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "poplar-panel-inspection": {
@@ -748,14 +844,16 @@
     "width": 960,
     "height": 542,
     "variants": [
-      640
+      640,
+      960
     ]
   },
   "qc-bending-test": {
     "width": 1000,
     "height": 545,
     "variants": [
-      640
+      640,
+      1000
     ]
   },
   "qc-caliper-ffp": {
@@ -764,7 +862,8 @@
     "variants": [
       640,
       1200,
-      1920
+      1920,
+      2163
     ]
   },
   "qc-depth-gauge-ffp": {
@@ -782,14 +881,16 @@
     "height": 1742,
     "variants": [
       640,
-      1200
+      1200,
+      1726
     ]
   },
   "qc-dimension-check": {
     "width": 1060,
     "height": 1280,
     "variants": [
-      640
+      640,
+      1060
     ]
   },
   "qc-moisture-meter-kosmex": {
@@ -806,7 +907,8 @@
     "width": 963,
     "height": 1280,
     "variants": [
-      640
+      640,
+      963
     ]
   },
   "qc-tape-measure-ffp": {
@@ -824,7 +926,8 @@
     "height": 1199,
     "variants": [
       640,
-      1200
+      1200,
+      1600
     ]
   },
   "raw-acacia-stacks": {
@@ -838,7 +941,8 @@
     "width": 1001,
     "height": 1600,
     "variants": [
-      640
+      640,
+      1001
     ]
   },
   "roof-panel-workers": {
@@ -846,7 +950,8 @@
     "height": 800,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "saw-cutting-board": {
@@ -854,7 +959,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "signing-documents": {
@@ -862,7 +968,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "site-engineers-plans": {
@@ -870,7 +977,8 @@
     "height": 771,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "styrax-plywood-stack": {
@@ -888,14 +996,16 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "upholstery-panel-stack": {
     "width": 721,
     "height": 899,
     "variants": [
-      640
+      640,
+      721
     ]
   },
   "veneer-core-patching": {
@@ -924,7 +1034,8 @@
     "variants": [
       640,
       1200,
-      1920
+      1920,
+      2400
     ]
   },
   "veneer-joint-machine": {
@@ -963,7 +1074,8 @@
     "variants": [
       640,
       1200,
-      1920
+      1920,
+      2400
     ]
   },
   "veneer-sorting-floor": {
@@ -1001,7 +1113,8 @@
     "height": 858,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "warehouse-aisle": {
@@ -1009,7 +1122,8 @@
     "height": 853,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "warehouse-storage": {
@@ -1017,7 +1131,8 @@
     "height": 1024,
     "variants": [
       640,
-      1200
+      1200,
+      1536
     ]
   },
   "water-drops-wood-edge": {
@@ -1025,7 +1140,8 @@
     "height": 683,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "wooden-pallets": {
@@ -1033,7 +1149,8 @@
     "height": 830,
     "variants": [
       640,
-      1200
+      1200,
+      1280
     ]
   },
   "film-pattern": {
