@@ -6,7 +6,7 @@ const article: Article = {
   title: "MDO, HDO or Phenolic Film: Which Overlay for Concrete?",
   description:
     "HDO vs phenolic film plywood for concrete forms: resin content, reuse ranges, concrete finish and cost, with the APA figures and what EU buyers get offered.",
-  date: "2026-12-03",
+  date: "2026-11-30",
   readMinutes: 12,
   keyword: "hdo vs phenolic film plywood",
   takeaways: [

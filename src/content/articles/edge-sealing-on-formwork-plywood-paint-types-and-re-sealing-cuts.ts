@@ -6,7 +6,7 @@ const article: Article = {
   title: "Edge Sealing on Formwork Plywood: Paint Types and Re-sealing Cuts",
   description:
     "Formwork plywood edge sealing explained: why cut edges fail first, which paint types work, how to reseal on site and what to check on delivery.",
-  date: "2026-12-03",
+  date: "2026-11-30",
   readMinutes: 11,
   keyword: "formwork plywood edge sealing",
   takeaways: [

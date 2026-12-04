@@ -6,7 +6,7 @@ const article: Article = {
   title: "Water Resistance of Film Faced Plywood: Boil Test Results",
   description:
     "Film faced plywood water resistance is proven by boil testing. What BR-6h and BR-12h mean, how EN 314-1 pre-treatments work and how to read a bond report.",
-  date: "2026-12-03",
+  date: "2026-11-30",
   readMinutes: 11,
   keyword: "film faced plywood water resistance",
   takeaways: [

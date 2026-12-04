@@ -6,7 +6,7 @@ const article: Article = {
   title: "Maximise Formwork Reuse: Cleaning and Release Agents",
   description:
     "A formwork plywood release agent and a cleaning routine decide how many pours a panel survives. Agent types, dosing, stripping times and reuse economics.",
-  date: "2026-12-03",
+  date: "2026-11-30",
   readMinutes: 12,
   keyword: "formwork plywood release agent",
   takeaways: [

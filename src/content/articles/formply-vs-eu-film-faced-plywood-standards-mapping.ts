@@ -6,7 +6,7 @@ const article: Article = {
   title: "Formply vs EU Film Faced Plywood: Standards Mapping",
   description:
     "Formply vs film faced plywood explained: how AS 6669, AS 3610 and AS/NZS 2269 map onto EN 13986, EN 636 and EN 314-2 when you specify panels.",
-  date: "2026-12-03",
+  date: "2026-11-30",
   readMinutes: 11,
   keyword: "formply vs film faced plywood",
   takeaways: [

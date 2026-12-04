@@ -6,7 +6,7 @@ const article: Article = {
   title: "Formwork Plywood or Marine Plywood? EU Standard Comparison",
   description:
     "Formwork plywood vs marine plywood compared against EN 636, EN 314-2 and BS 1088: what each standard actually controls, and which panel suits which job.",
-  date: "2026-12-03",
+  date: "2026-11-30",
   readMinutes: 11,
   keyword: "formwork plywood vs marine plywood",
   takeaways: [

@@ -6,7 +6,7 @@ const article: Article = {
   title: "Reuse Cycles by Grade: Real Site Data for Film Faced Plywood",
   description:
     "Film faced plywood reuse cycles compared by grade: what 6-8, 10-12 and 20+ pours mean in practice, what destroys panels early and how to track cost per pour.",
-  date: "2026-12-03",
+  date: "2026-11-30",
   readMinutes: 12,
   keyword: "film faced plywood reuse cycles",
   takeaways: [

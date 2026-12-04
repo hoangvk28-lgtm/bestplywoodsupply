@@ -6,7 +6,7 @@ const article: Article = {
   title: "Formwork Plywood Thickness by Pour Pressure",
   description:
     "Choosing formwork plywood thickness from pour pressure: what drives fresh concrete pressure, how thickness and stud spacing trade off, and what to specify.",
-  date: "2026-12-03",
+  date: "2026-11-30",
   readMinutes: 12,
   keyword: "formwork plywood thickness",
   takeaways: [

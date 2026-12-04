@@ -6,7 +6,7 @@ const article: Article = {
   title: "Slab Formwork with Film Faced Plywood: Panel Layout Guide",
   description:
     "How to lay out slab formwork plywood so panels survive the full job: sheet direction, joist spacing, joint placement, cut strategy and a reuse plan.",
-  date: "2026-12-03",
+  date: "2026-11-30",
   readMinutes: 12,
   keyword: "slab formwork plywood",
   takeaways: [

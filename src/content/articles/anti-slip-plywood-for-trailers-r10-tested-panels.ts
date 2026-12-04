@@ -6,7 +6,7 @@ const article: Article = {
   title: "Anti-Slip Plywood for Trailers: R10 Tested Panels",
   description:
     "Anti slip plywood for trailer and container floors: what the DIN 51130 R bands mean, the R10 ramp test result on an 18 mm panel, and how to specify it.",
-  date: "2026-12-03",
+  date: "2026-11-30",
   readMinutes: 11,
   keyword: "anti slip plywood trailer",
   takeaways: [
