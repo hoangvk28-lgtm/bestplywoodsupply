@@ -41,6 +41,13 @@ const article: Article = {
       note: "Edge sealing is a declared feature in the Kosmex specification, sourced from company product information. Ask for it to be confirmed on your order specification so it is contractual rather than assumed. See [Product Specifications](/quality/product-specifications/).",
     },
     {
+      h: "Premium grade: factory edges painted twice",
+      p: [
+        "The same logic that makes two thin coats better than one on site applies at the factory. On the [Premium grade](/products/film-faced-plywood/premium-grade/), Kosmex paints the edges **twice**, so the sealing layer is firm, smooth and well keyed to the end grain. Many other suppliers apply a single coat, which is partly absorbed by the cut veneer ends and can leave thin spots at corners and glue lines.",
+        "When you compare quotations, ask each supplier how many coats are applied to the edges and have it written into the order specification. Then check at delivery with the colour and continuity points above. A second factory coat does not make the panel waterproof, but it gives your site team a better starting point before the first cut is ever made.",
+      ],
+    },
+    {
       h: "Paint types for edge sealing, compared",
       table: {
         caption: "Edge sealer options for formwork plywood",
